@@ -51,12 +51,7 @@
    "build": "26120101"
   },
   {
-   "id": "s02",
-   "ext": "ext_s02",
-   "file": "s02.json",
-   "name": "Monolit tokenek",
-   "desc": "Sötét, középre rendezett + és az 01 stílusa.",
-   "size": 5081,
+"id": "s02", "ext": "ext_s02", "file": "s02.json", "name": "Monolit tokenek", "desc": "Sötét tokenek, 1/2/3/4/5 oszlop, középre rendezett +.", "size": 5410, "sha": "68e996a08b86850dcfc16a6ac2cf6a5a7c926a253c2ab4f8d6febbbdc9f95ac2", "lvl": 1, "kind": "téma", "state": "ready", "date": "2026-12-03", "off": "__cdS02Off", "build": "26120301",
    "needs": [
     "e01",
     "k01"
@@ -69,16 +64,12 @@
    "build": "26120101"
   },
   {
-   "id": "c02",
-   "ext": "ext_c02",
-   "file": "c02.json",
-   "name": "Kártya kézben",
-   "desc": "⋯ menü: Copy, Edit, Zoom, Close.",
-   "size": 3604,
+   "id": "c02", "ext": "ext_c02", "file": "c02.json", "name": "Kártya ⋮ menü", "desc": "⋮ menü, szerkesztés a kártyán, kategória-sor, Kuka.", "size": 6415, "sha": "d8f7af507d28009ab2675a523c92bbe732fb4acf5edc539725f95072e4c65558", "lvl": 1, "kind": "kártya", "state": "ready", "date": "2026-12-03", "off": "__cdC02Off", "build": "26120301",
    "needs": [
     "e01",
     "k01",
-    "t01"
+    "t01", 
+    "s02"
    ],
    "lvl": 1,
    "kind": "kártya",
