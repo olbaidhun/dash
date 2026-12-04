@@ -50,19 +50,7 @@
    "off": "__cdT01Off",
    "build": "26120101"
   },
-  {
-"id": "s02", "ext": "ext_s02", "file": "s02.json", "name": "Monolit tokenek", "desc": "Sötét tokenek, 1/2/3/4/5 oszlop, középre rendezett +.", "size": 5410, "sha": "68e996a08b86850dcfc16a6ac2cf6a5a7c926a253c2ab4f8d6febbbdc9f95ac2", "lvl": 1, "kind": "téma", "state": "ready", "date": "2026-12-03", "off": "__cdS02Off", "build": "26120301",
-   "needs": [
-    "e01",
-    "k01"
-   ],
-   "lvl": 1,
-   "kind": "téma",
-   "state": "ready",
-   "date": "2026-12-01",
-   "off": "__cdS02Off",
-   "build": "26120101"
-  },
+  {"id": "s02", "ext": "ext_s02", "file": "s02.json", "name": "Monolit tokenek", "desc": "Sötét tokenek, 1/2/3/4/5 oszlop, középre rendezett +.", "size": 5811, "sha": "6cfdb2fffc46769d5b55825008c52e125f511a7701eebfa15ae1c8275193463d", "needs": ["e01", "k01"], "lvl": 1, "kind": "téma", "state": "ready", "date": "2026-12-03", "off": "__cdS02Off", "build": "26120302"},
   {
    "id": "c02", "ext": "ext_c02", "file": "c02.json", "name": "Kártya ⋮ menü", "desc": "⋮ menü, szerkesztés a kártyán, kategória-sor, Kuka.", "size": 6415, "sha": "d8f7af507d28009ab2675a523c92bbe732fb4acf5edc539725f95072e4c65558", "lvl": 1, "kind": "kártya", "state": "ready", "date": "2026-12-03", "off": "__cdC02Off", "build": "26120301",
    "needs": [
@@ -96,7 +84,7 @@
    "date": "2026-12-01",
    "off": "__cdC03Off",
    "build": "26120101"
-  },
+  },{"id": "k03", "ext": "ext_k03", "file": "k03.json", "name": "Kategóriasor", "desc": "Egysoros kategóriasor, lista, Kuka nézet.", "size": 5332, "sha": "e5fb216da1b33efd0021f34e675f2c3e01500d4bc921436ba412eaa38e6384dc", "needs": ["e01", "k01", "t01", "s02", "c02"], "lvl": 1, "kind": "kártya", "state": "ready", "date": "2026-12-03", "off": "__cdK03Off", "build": "26120302"},
   {
    "id": "l01",
    "ext": "ext_l01",
@@ -116,21 +104,7 @@
    "off": "__cdL01Off",
    "build": "26120101"
   },
-  {
-   "id": "h02",
-   "ext": "ext_h02",
-   "file": "h02.json",
-   "name": "01 · Indulás",
-   "desc": "Minden egyben: +, kártyák, menü, kategóriák, tippek.",
-   "size": 2985,
-   "needs": [
-    "e01",
-    "k01",
-    "t01",
-    "s02",
-    "c02",
-    "c03",
-    "l01"
+{"id": "h02", "ext": "ext_h02", "file": "h02.json", "name": "Tippek", "desc": "Rövid útmutató a ⋮ menüről és a kategóriákról.", "size": 3018, "sha": "320aae0c5a83761cdfff55c58388dc6292c5b8cb3757f9d09194e20ba569250b", "needs": ["e01", "k01", "t01", "s02", "c02", "k03"], "lvl": 1, "kind": "01", "state": "ready", "date": "2026-12-03", "off": "__cdH02Off", "build": "26120302"}
    ],
    "lvl": 0,
    "kind": "01",
