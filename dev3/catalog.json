@@ -1,13 +1,200 @@
 {
  "items": [
-  {"id": "e01", "ext": "ext_e01", "file": "e01.json", "name": "Eseménybusz", "desc": "Alap: a többi ide csatlakozik.", "size": 1688, "needs": [], "lvl": 1, "kind": "alap", "state": "ready", "date": "2026-12-01", "off": "__cdE01Off", "build": "26120101"},
-  {"id": "k01", "ext": "ext_k01", "file": "k01.json", "name": "Kit", "desc": "Segédek és tiszta lebontás.", "size": 3667, "needs": ["e01"], "lvl": 1, "kind": "alap", "state": "ready", "date": "2026-12-01", "off": "__cdK01Off", "build": "26120101"},
-  {"id": "t01", "ext": "ext_t01", "file": "t01.json", "name": "REG + Ctrl+K", "desc": "Egyetlen műveletregiszter.", "size": 9790, "needs": ["k01", "e01"], "lvl": 1, "kind": "mag", "state": "ready", "date": "2026-12-01", "off": "__cdT01Off", "build": "26120101"},
-  {"id": "s02", "ext": "ext_s02", "file": "s02.json", "name": "Monolit tokenek", "desc": "Sötét tokenek, 1/2/3/4/5 oszlop, középre rendezett +.", "size": 5811, "needs": ["e01", "k01"], "lvl": 1, "kind": "téma", "state": "ready", "date": "2026-12-03", "off": "__cdS02Off", "build": "26120302"},
- {"id":"t03","ext":"ext_t03","file":"t03.json","name":"Kategória + rendezés","desc":"Közös kategórialista, Kuka-név és rendezés a REG-ben.","size":3987,"needs":["e01","k01","t01"],"lvl":1,"kind":"mag","state":"ready","date":"2026-12-10","off":"__cdT03Off","build":"26121001"},  {"id": "c02", "ext": "ext_c02", "file": "c02.json", "name": "Kártya ⋮ menü", "desc": "⋮ menü: Copy és Edit kapcsoló, sorrend, eltávolítás, visszahozás.", "size": 12013, "needs": ["e01", "k01", "t01", "s02"], "lvl": 1, "kind": "kártya", "state": "ready", "date": "2026-12-07", "off": "__cdC02Off", "build": "26120701"},
-  {"id": "k03", "ext": "ext_k03", "file": "k03.json", "name": "Kategóriasor", "desc": "Egysoros kategóriasor, lista, Kuka nézet.", "size": 5332, "needs": ["e01", "k01", "t01", "s02", "c02"], "lvl": 1, "kind": "kártya", "state": "ready", "date": "2026-12-03", "off": "__cdK03Off", "build": "26120302"},
-  {"id": "c03", "ext": "ext_c03", "file": "c03.json", "name": "Kártya Close", "desc": "A piros × a Kukába teszi a kártyát; Close button kapcsoló, Vissza.", "size": 2341, "needs": ["e01", "k01", "t01", "s02", "c02", "k03"], "lvl": 1, "kind": "kártya", "state": "ready", "date": "2026-12-07", "off": "__cdC03Off", "build": "26120702"},
-  {"id": "h02", "ext": "ext_h02", "file": "h02.json", "name": "Tippek", "desc": "Rövid útmutató a ⋮ menüről és a kategóriákról.", "size": 3018, "needs": ["e01", "k01", "t01", "s02", "c02", "k03"], "lvl": 1, "kind": "01", "state": "ready", "date": "2026-12-03", "off": "__cdH02Off", "build": "26120302"},
-    {"id": "c04", "ext": "ext_c04", "file": "c04.json", "name": "Kártya Numbers", "desc": "Karakterszám a kártyán; Numbers on card kapcsoló.", "size": 2143, "needs": ["e01", "k01", "t01", "s02", "c02"], "lvl": 1, "kind": "kártya", "state": "ready", "date": "2026-12-09", "off": "__cdC04Off", "build": "26120901"}
+  {
+   "id": "e01",
+   "ext": "ext_e01",
+   "file": "e01.json",
+   "name": "Eseménybusz",
+   "desc": "Alap: a többi ide csatlakozik.",
+   "size": 1688,
+   "needs": [],
+   "lvl": 1,
+   "kind": "alap",
+   "state": "ready",
+   "date": "2026-12-01",
+   "off": "__cdE01Off",
+   "build": "26120101"
+  },
+  {
+   "id": "k01",
+   "ext": "ext_k01",
+   "file": "k01.json",
+   "name": "Kit",
+   "desc": "Segédek és tiszta lebontás.",
+   "size": 3667,
+   "needs": [
+    "e01"
+   ],
+   "lvl": 1,
+   "kind": "alap",
+   "state": "ready",
+   "date": "2026-12-01",
+   "off": "__cdK01Off",
+   "build": "26120101"
+  },
+  {
+   "id": "t01",
+   "ext": "ext_t01",
+   "file": "t01.json",
+   "name": "REG + Ctrl+K",
+   "desc": "Egyetlen műveletregiszter.",
+   "size": 9790,
+   "needs": [
+    "k01",
+    "e01"
+   ],
+   "lvl": 1,
+   "kind": "mag",
+   "state": "ready",
+   "date": "2026-12-01",
+   "off": "__cdT01Off",
+   "build": "26120101"
+  },
+  {
+   "id": "t03",
+   "ext": "ext_t03",
+   "file": "t03.json",
+   "name": "Kategória + rendezés",
+   "desc": "Közös kategórialista, Kuka-név és rendezés a REG-ben.",
+   "size": 4226,
+   "needs": [
+    "e01",
+    "k01",
+    "t01"
+   ],
+   "lvl": 1,
+   "kind": "mag",
+   "state": "ready",
+   "date": "2026-12-10",
+   "off": "__cdT03Off",
+   "build": "26121002"
+  },
+  {
+   "id": "s02",
+   "ext": "ext_s02",
+   "file": "s02.json",
+   "name": "Monolit tokenek",
+   "desc": "Sötét tokenek, 1-5 oszlop, felső sor egyben, kategórialista, kék pin-jel.",
+   "size": 7074,
+   "needs": [
+    "e01",
+    "k01"
+   ],
+   "lvl": 1,
+   "kind": "téma",
+   "state": "ready",
+   "date": "2026-12-10",
+   "off": "__cdS02Off",
+   "build": "26121002"
+  },
+  {
+   "id": "c02",
+   "ext": "ext_c02",
+   "file": "c02.json",
+   "name": "Kártya ⋮ menü",
+   "desc": "⋮ menü: Copy és Edit kapcsoló, sorrend, eltávolítás, visszahozás.",
+   "size": 12013,
+   "needs": [
+    "e01",
+    "k01",
+    "t01",
+    "s02"
+   ],
+   "lvl": 1,
+   "kind": "kártya",
+   "state": "ready",
+   "date": "2026-12-07",
+   "off": "__cdC02Off",
+   "build": "26120701"
+  },
+  {
+   "id": "k03",
+   "ext": "ext_k03",
+   "file": "k03.json",
+   "name": "Kategóriasor",
+   "desc": "Kategóriasor a felső sorban: Mind + lista, új kategória, + az aktív kategóriába, Kuka (Vissza, azonnali ×).",
+   "size": 7192,
+   "needs": [
+    "e01",
+    "k01",
+    "t01",
+    "t03",
+    "s02",
+    "c02"
+   ],
+   "lvl": 1,
+   "kind": "kártya",
+   "state": "ready",
+   "date": "2026-12-10",
+   "off": "__cdK03Off",
+   "build": "26121002"
+  },
+  {
+   "id": "c03",
+   "ext": "ext_c03",
+   "file": "c03.json",
+   "name": "Kártya Close",
+   "desc": "A piros × a Kukába teszi a kártyát; Close button kapcsoló, Vissza.",
+   "size": 2438,
+   "needs": [
+    "e01",
+    "k01",
+    "t01",
+    "t03",
+    "s02",
+    "c02",
+    "k03"
+   ],
+   "lvl": 1,
+   "kind": "kártya",
+   "state": "ready",
+   "date": "2026-12-10",
+   "off": "__cdC03Off",
+   "build": "26121002"
+  },
+  {
+   "id": "h02",
+   "ext": "ext_h02",
+   "file": "h02.json",
+   "name": "Tippek",
+   "desc": "Rövid útmutató a ⋮ menüről és a kategóriákról.",
+   "size": 3018,
+   "needs": [
+    "e01",
+    "k01",
+    "t01",
+    "s02",
+    "c02",
+    "k03"
+   ],
+   "lvl": 1,
+   "kind": "01",
+   "state": "ready",
+   "date": "2026-12-03",
+   "off": "__cdH02Off",
+   "build": "26120302"
+  },
+  {
+   "id": "c04",
+   "ext": "ext_c04",
+   "file": "c04.json",
+   "name": "Kártya Numbers",
+   "desc": "Karakterszám a kártyán; Numbers on card kapcsoló.",
+   "size": 2205,
+   "needs": [
+    "e01",
+    "k01",
+    "t01",
+    "t03",
+    "s02",
+    "c02"
+   ],
+   "lvl": 1,
+   "kind": "kártya",
+   "state": "ready",
+   "date": "2026-12-10",
+   "off": "__cdC04Off",
+   "build": "26121002"
+  }
  ]
 }
