@@ -1,0 +1,27 @@
+/* lft: balos segéd — az s02 stíluslapjába kerül (L4); tokenek + a logika --lw / --lf-z változói */
+#lf,#lf-f{position:fixed;z-index:var(--lf-z,100000);background:var(--surf,#14161e);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid var(--brd,#fff1);color:var(--txt,#f0ece4);box-sizing:border-box;overflow:hidden auto}
+#lf{left:0;top:0;bottom:0;width:var(--lw,0px);padding:44px 0 52px;border-width:0 1px 0 0;transition:width .15s}
+#lf-f{left:var(--lw,0px);top:0;width:220px;max-height:70vh;padding:6px 0;border-radius:0 10px 10px 0;z-index:calc(var(--lf-z,100000) + 1)}
+#lf-z{position:fixed;top:0;bottom:0;left:max(0px,calc(var(--lw,0px) - 3px));width:6px;z-index:calc(var(--lf-z,100000) + 2);cursor:pointer;touch-action:none;transition:left .15s}
+body:not([data-lf="0"]) #lf-z{cursor:ew-resize}
+#lf-z:hover{box-shadow:inset 0 0 0 1px var(--cyan,#00e5ff),0 0 8px var(--cyan,#00e5ff)}
+#lf-b{position:fixed;top:6px;left:4px;width:36px;height:36px;z-index:calc(var(--lf-z,100000) + 3);display:flex;align-items:center;justify-content:center;padding:0;border:0;border-radius:8px;background:none;color:var(--txt,#f0ece4);font-size:20px;cursor:pointer}
+#lf-b:hover,#lf .r:hover,#lf-f .r:hover,#lf .s:hover{background:var(--brd,#fff1)}
+#lf .r,#lf-f .r,#lf .s{display:flex;gap:10px;align-items:center;min-height:36px;padding:0 12px;white-space:nowrap;cursor:pointer;box-sizing:border-box}
+#lf .r span,#lf-f .r span,#lf .s span{flex:1;overflow:hidden;text-overflow:ellipsis}
+#lf svg,#lf-f svg{flex:none;font-size:18px}
+#lf .s svg:first-child{font-size:14px;transition:transform .15s;opacity:.6}#lf .s.on svg:first-child{transform:rotate(90deg)}
+#lf .g,#lf-f .g{color:var(--mut,#8a8f9a);font-size:11px;padding:8px 12px 4px}
+#lf .sb{padding-left:10px}
+#lf .sw,#lf-f .sw{flex:none;width:26px;height:14px;border-radius:7px;background:var(--brd,#fff1);position:relative;box-shadow:inset 0 0 0 1px var(--mut,#8a8f9a)}
+#lf .sw:after,#lf-f .sw:after{content:'';position:absolute;top:2px;left:2px;width:10px;height:10px;border-radius:50%;background:var(--mut,#8a8f9a);transition:transform .15s}
+#lf .sw.on,#lf-f .sw.on{background:var(--cyan,#00e5ff)}#lf .sw.on:after,#lf-f .sw.on:after{transform:translateX(12px);background:#0c0e14}
+body{transition:padding-left .15s}
+/* eltolás: ikonsor 740 px fölött, teljes állás 1200 px fölött (mérve: nincs túlcsordulás); alatta ráfekszik, mellékattintásra zár */
+@media(min-width:740px){body[data-lf="1"]{padding-left:var(--lw)}}
+@media(min-width:1200px){body[data-lf="2"]{padding-left:var(--lw)}}
+@media(max-width:1299px){.top{padding-left:52px}}
+@media(max-width:739px){#lf-z{display:none}
+#lf-f{left:0;right:0;bottom:0;top:auto!important;width:auto;max-height:60vh;border-radius:14px 14px 0 0}}
+@media(prefers-reduced-motion:reduce){#lf,#lf-z,body,#lf-f{transition:none}}
+#lf .gr,#lf-f .gr{display:flex;flex:none;margin-left:-6px;cursor:grab;touch-action:none;opacity:.45;padding:6px 2px}#lf .gr:hover,#lf-f .gr:hover{opacity:1}#lf [aria-grabbed=true],#lf-f [aria-grabbed=true]{background:var(--brd,#fff1)}
